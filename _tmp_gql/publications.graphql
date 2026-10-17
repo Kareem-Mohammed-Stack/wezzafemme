@@ -1,0 +1,9 @@
+query {
+  publications(first: 20) {
+    nodes {
+      id
+      name
+      autoPublish
+    }
+  }
+}

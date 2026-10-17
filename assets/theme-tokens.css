@@ -1,0 +1,56 @@
+/*
+  Master design tokens.
+
+  Brand colors are printed in layout/theme.liquid from Theme settings → Brand:
+  --color-primary, --color-secondary, --color-accent, --color-on-primary
+
+  Header            sections/header.liquid
+                    assets/orca-header.css
+                    assets/orca-header.js
+  Hero              sections/slideshow.liquid
+  Collections       sections/collection-list.liquid
+                    snippets/orca-collection-card.liquid
+                    assets/orca-collections.css
+  Product card      snippets/card-product.liquid
+                    assets/component-card.css
+  Product page      sections/main-product.liquid
+                    assets/section-main-product.css
+  Cart drawer       sections/cart-drawer.liquid
+                    snippets/cart-drawer.liquid
+                    assets/component-cart-drawer.css
+  Testimonials      sections/orca-testimonials.liquid
+  FAQ               sections/orca-faq.liquid
+  Footer            sections/footer.liquid
+                    assets/orca-footer.css
+  Store copy        snippets/store-copy.liquid
+*/
+
+:root {
+  --font-size-xs: 1.2rem;
+  --font-size-sm: 1.4rem;
+  --font-size-md: 1.6rem;
+  --font-size-lg: 2rem;
+  --font-size-xl: 2.8rem;
+  --font-size-h1: 4rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 650;
+
+  --spacing-xs: 0.4rem;
+  --spacing-sm: 0.8rem;
+  --spacing-md: 1.6rem;
+  --spacing-lg: 2.4rem;
+  --spacing-xl: 4.8rem;
+
+  --radius-sm: 0.4rem;
+  --radius-md: 0.8rem;
+  --radius-lg: 1.6rem;
+
+  --shadow-sm: 0 8px 32px rgba(var(--color-foreground), 0.07);
+  --shadow-md: 0 18px 40px color-mix(in srgb, var(--color-primary) 32%, transparent);
+  --shadow-lg: 0 20px 40px rgba(var(--color-foreground), 0.08);
+
+  --container-width: var(--page-width);
+  --header-height: 7.2rem;
+}

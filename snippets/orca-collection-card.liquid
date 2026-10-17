@@ -1,0 +1,133 @@
+{% doc %}
+  Collection card with a gradient stage, product on a pedestal, title, and count.
+
+  @param {object} [card_collection] - Collection to render
+  @param {number} [index] - Card index for staggered decoration
+  @param {string} [hero] - Cutout key for the product on the pedestal
+
+  @example
+  {% render 'orca-collection-card', card_collection: collection, index: forloop.index %}
+{% enddoc %}
+
+{%- liquid
+  assign hero_key = hero | default: ''
+  if hero_key == blank or hero_key == 'auto'
+    case card_collection.handle
+      when 'beauty-hair'
+        assign hero_key = 'straightener'
+      when 'home-living'
+        assign hero_key = 'necklace'
+      when 'pet-care'
+        assign hero_key = 'petbed'
+      when 'wellness'
+        assign hero_key = 'pillow'
+      when 'lighting'
+        assign hero_key = 'nightlight'
+      when 'kids-baby'
+        assign hero_key = 'kids-figurine'
+      else
+        assign hero_key = ''
+    endcase
+  endif
+  assign cutout = ''
+  assign cutout_width = 1200
+  assign cutout_height = 1200
+  case hero_key
+    when 'straightener', 'necklace', 'soursop', 'petbed', 'pillow', 'blower', 'nightlight', 'kids-figurine'
+      assign cutout = 'orca-cutout-' | append: hero_key | append: '.png'
+  endcase
+  case hero_key
+    when 'straightener'
+      assign cutout_width = 452
+      assign cutout_height = 1200
+    when 'necklace'
+      assign cutout_width = 1261
+      assign cutout_height = 804
+    when 'soursop'
+      assign cutout_width = 536
+      assign cutout_height = 1200
+    when 'petbed'
+      assign cutout_width = 1200
+      assign cutout_height = 768
+    when 'pillow'
+      assign cutout_width = 1200
+      assign cutout_height = 612
+    when 'blower'
+      assign cutout_width = 1200
+      assign cutout_height = 1169
+    when 'nightlight'
+      assign cutout_width = 1200
+      assign cutout_height = 932
+    when 'kids-figurine'
+      assign cutout_width = 1200
+      assign cutout_height = 1126
+  endcase
+  assign media = card_collection.featured_image
+  if media == blank and card_collection.products.first.featured_image != blank
+    assign media = card_collection.products.first.featured_image
+  endif
+  assign count = card_collection.all_products_count | default: 0
+  if card_collection.title != blank
+    assign title = card_collection.title
+  else
+    assign title = 'onboarding.collection_title' | t
+  endif
+-%}
+
+{%- if card_collection != blank and card_collection.url != blank -%}
+  <a href="{{ card_collection.url }}" class="orca-cat-card">
+{%- else -%}
+  <div class="orca-cat-card orca-cat-card--placeholder" role="link" aria-disabled="true">
+{%- endif -%}
+  <span class="orca-cat-card__scene" style="background-image: url('{{ 'orca-collection-stage.png' | asset_url }}');" aria-hidden="true"></span>
+  <span class="orca-cat-card__overlay" aria-hidden="true"></span>
+  <span class="orca-cat-card__stage">
+    {%- if cutout != blank -%}
+      <span class="orca-cat-card__product orca-cat-card__product--{{ hero_key }}">
+        <span class="orca-cat-card__figure">
+          <img
+            src="{{ cutout | asset_url }}"
+            alt=""
+            class="orca-cat-card__image"
+            width="{{ cutout_width }}"
+            height="{{ cutout_height }}"
+            loading="lazy"
+            decoding="async"
+          >
+        </span>
+      </span>
+    {%- elsif media != blank -%}
+      <span class="orca-cat-card__product orca-cat-card__product--photo">
+        <span class="orca-cat-card__figure">
+          {{
+            media
+            | image_url: width: 1200
+            | image_tag:
+              class: 'orca-cat-card__image',
+              widths: '600, 900, 1200',
+              sizes: '(min-width: 990px) 28vw, (min-width: 750px) 44vw, 86vw',
+              loading: 'lazy',
+              alt: ''
+          }}
+        </span>
+      </span>
+    {%- else -%}
+      <span class="orca-cat-card__product orca-cat-card__product--empty" aria-hidden="true"></span>
+    {%- endif -%}
+  </span>
+  <span class="orca-cat-card__footer">
+    <span class="orca-cat-card__copy">
+      <span class="orca-cat-card__title">{{ title | escape }}</span>
+      {%- if card_collection != blank -%}
+        <span class="orca-cat-card__count">{{ 'sections.collection_list.product_count' | t: count: count }}</span>
+      {%- endif -%}
+    </span>
+    <span class="orca-cat-card__go" aria-hidden="true">
+      {% render 'orca-icon', icon: 'arrow-right' %}
+    </span>
+  </span>
+{%- if card_collection != blank and card_collection.url != blank -%}
+  </a>
+{%- else -%}
+  </div>
+{%- endif -%}

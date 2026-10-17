@@ -1,0 +1,211 @@
+{{ 'orca-about.css' | asset_url | stylesheet_tag }}
+
+<div class="orca-about">
+  <section class="orca-about__band orca-about__hero color-{{ section.settings.hero_scheme }} gradient" aria-labelledby="AboutHero-{{ section.id }}">
+    <div class="page-width">
+      {%- if section.settings.hero_eyebrow != blank -%}
+        <p class="orca-about__eyebrow">{% render 'store-copy', text: section.settings.hero_eyebrow %}</p>
+      {%- endif -%}
+      {%- if section.settings.hero_heading != blank -%}
+        <h1 id="AboutHero-{{ section.id }}" class="orca-about__title h0">{{ section.settings.hero_heading | escape }}</h1>
+      {%- endif -%}
+      {%- if section.settings.hero_text != blank -%}
+        <div class="orca-about__lead rte">{% render 'store-copy', text: section.settings.hero_text %}</div>
+      {%- endif -%}
+      {%- if shop.email != blank -%}
+        <div class="orca-about__actions">
+          <a class="button button--primary" href="mailto:{{ shop.email }}">Contact</a>
+        </div>
+      {%- endif -%}
+    </div>
+  </section>
+
+  <section class="orca-about__band color-{{ section.settings.story_scheme }} gradient" aria-labelledby="AboutStory-{{ section.id }}">
+    <div class="page-width">
+      <div class="orca-about__split">
+        <div>
+          {%- if section.settings.story_eyebrow != blank -%}
+            <p class="orca-about__eyebrow">{{ section.settings.story_eyebrow | escape }}</p>
+          {%- endif -%}
+          {%- if section.settings.story_heading != blank -%}
+            <h2 id="AboutStory-{{ section.id }}" class="orca-about__title h1">{{ section.settings.story_heading | escape }}</h2>
+          {%- endif -%}
+        </div>
+        {%- if section.settings.story_text != blank -%}
+          <div class="orca-about__copy rte">{% render 'store-copy', text: section.settings.story_text %}</div>
+        {%- endif -%}
+      </div>
+
+      {%- assign orca_about_has_values = false -%}
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'value' and block.settings.title != blank -%}
+          {%- assign orca_about_has_values = true -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- if orca_about_has_values -%}
+        <div class="orca-about__values">
+          {%- for block in section.blocks -%}
+            {%- if block.type == 'value' and block.settings.title != blank -%}
+              <article class="orca-about__value" {{ block.shopify_attributes }}>
+                <span class="orca-about__icon" aria-hidden="true">
+                  {%- render 'icon-accordion', icon: block.settings.icon -%}
+                </span>
+                <div>
+                  <h3 class="orca-about__value-title">{{ block.settings.title | escape }}</h3>
+                  {%- if block.settings.text != blank -%}
+                    <p class="orca-about__value-text">{{ block.settings.text | escape }}</p>
+                  {%- endif -%}
+                </div>
+              </article>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+  </section>
+
+  <section class="orca-about__band orca-about__statement color-{{ section.settings.quote_scheme }} gradient" aria-label="{{ section.settings.quote_attribution | escape }}">
+    <div class="page-width">
+      {%- if section.settings.quote_text != blank -%}
+        <blockquote class="orca-about__quote rte">{{ section.settings.quote_text }}</blockquote>
+      {%- endif -%}
+      {%- if section.settings.quote_attribution != blank -%}
+        <p class="orca-about__attribution">{% render 'store-copy', text: section.settings.quote_attribution %}</p>
+      {%- endif -%}
+    </div>
+  </section>
+
+  <section class="orca-about__band color-{{ section.settings.why_scheme }} gradient" aria-labelledby="AboutWhy-{{ section.id }}">
+    <div class="page-width">
+      <div class="orca-about__center">
+        {%- if section.settings.why_eyebrow != blank -%}
+          <p class="orca-about__eyebrow">{{ section.settings.why_eyebrow | escape }}</p>
+        {%- endif -%}
+        {%- if section.settings.why_heading != blank -%}
+          <h2 id="AboutWhy-{{ section.id }}" class="orca-about__title h1">{% render 'store-copy', text: section.settings.why_heading %}</h2>
+        {%- endif -%}
+        {%- if section.settings.why_text != blank -%}
+          <p class="orca-about__intro">{{ section.settings.why_text | escape }}</p>
+        {%- endif -%}
+      </div>
+      <div class="orca-about__cards">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'benefit' and block.settings.title != blank -%}
+            <article class="orca-about__card content-container color-{{ section.settings.card_scheme }} gradient" {{ block.shopify_attributes }}>
+              <span class="orca-about__icon" aria-hidden="true">
+                {%- render 'icon-accordion', icon: block.settings.icon -%}
+              </span>
+              <h3 class="orca-about__card-title">{{ block.settings.title | escape }}</h3>
+              {%- if block.settings.text != blank -%}
+                <p class="orca-about__card-text">{{ block.settings.text | escape }}</p>
+              {%- endif -%}
+            </article>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </section>
+
+  <section class="orca-about__band color-{{ section.settings.approach_scheme }} gradient" aria-labelledby="AboutApproach-{{ section.id }}">
+    <div class="page-width">
+      <div class="orca-about__narrow">
+        {%- if section.settings.approach_eyebrow != blank -%}
+          <p class="orca-about__eyebrow">{{ section.settings.approach_eyebrow | escape }}</p>
+        {%- endif -%}
+        {%- if section.settings.approach_heading != blank -%}
+          <h2 id="AboutApproach-{{ section.id }}" class="orca-about__title h1">{{ section.settings.approach_heading | escape }}</h2>
+        {%- endif -%}
+        {%- if section.settings.approach_text != blank -%}
+          <div class="orca-about__copy rte">{{ section.settings.approach_text }}</div>
+        {%- endif -%}
+      </div>
+    </div>
+  </section>
+</div>
+
+{% schema %}
+{
+  "name": "About",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "header", "content": "Hero" },
+    { "type": "text", "id": "hero_eyebrow", "label": "Eyebrow", "default": "About WezzaFamme" },
+    { "type": "text", "id": "hero_heading", "label": "Heading", "default": "Everyday finds, chosen with care." },
+    { "type": "richtext", "id": "hero_text", "label": "Text", "default": "<p>At WezzaFamme, we bring together practical, stylish, and carefully selected products designed to make everyday shopping easier and more enjoyable.</p>" },
+    { "type": "color_scheme", "id": "hero_scheme", "label": "Color scheme", "default": "background-1" },
+    { "type": "header", "content": "Story" },
+    { "type": "text", "id": "story_eyebrow", "label": "Eyebrow", "default": "Our story & mission" },
+    { "type": "text", "id": "story_heading", "label": "Heading", "default": "Simple Shopping. Better Choices." },
+    { "type": "richtext", "id": "story_text", "label": "Text", "default": "<p>WezzaFamme was created with one simple goal: to make discovering useful and reliable products easier.</p><p>We carefully select products that combine practicality, quality, and value so our customers can shop with confidence.</p><p>Whether you're looking for something useful for your daily routine, a thoughtful gift, or a product that simply makes life easier, we aim to make the experience simple from the moment you visit our store until your order arrives.</p>" },
+    { "type": "color_scheme", "id": "story_scheme", "label": "Color scheme", "default": "accent-2" },
+    { "type": "header", "content": "Statement" },
+    { "type": "richtext", "id": "quote_text", "label": "Quote", "default": "<p>“We believe good shopping should feel simple, reliable, and worth coming back to.”</p>" },
+    { "type": "text", "id": "quote_attribution", "label": "Attribution", "default": "— The WezzaFamme Team" },
+    { "type": "color_scheme", "id": "quote_scheme", "label": "Color scheme", "default": "background-2" },
+    { "type": "header", "content": "Why shop with us" },
+    { "type": "text", "id": "why_eyebrow", "label": "Eyebrow", "default": "Why shop with us" },
+    { "type": "text", "id": "why_heading", "label": "Heading", "default": "What You Can Expect From WezzaFamme" },
+    { "type": "textarea", "id": "why_text", "label": "Intro", "default": "Every part of our shopping experience is designed around simplicity, reliability, and customer care." },
+    { "type": "color_scheme", "id": "why_scheme", "label": "Section color scheme", "default": "background-1" },
+    { "type": "color_scheme", "id": "card_scheme", "label": "Card color scheme", "default": "accent-2" },
+    { "type": "header", "content": "Approach" },
+    { "type": "text", "id": "approach_eyebrow", "label": "Eyebrow", "default": "Our approach" },
+    { "type": "text", "id": "approach_heading", "label": "Heading", "default": "Shopping Should Feel Easy" },
+    { "type": "richtext", "id": "approach_text", "label": "Text", "default": "<p>From discovering a product to receiving your order, we want every step to feel clear and straightforward.</p><p>That means simple product information, reliable delivery, practical policies, and support when you need it.</p>" },
+    { "type": "color_scheme", "id": "approach_scheme", "label": "Color scheme", "default": "background-1" }
+  ],
+  "blocks": [
+    {
+      "type": "value",
+      "name": "Value",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "default": "check_mark",
+          "options": [
+            { "value": "check_mark", "label": "Check" },
+            { "value": "price_tag", "label": "Price tag" },
+            { "value": "chat_bubble", "label": "Chat" },
+            { "value": "heart", "label": "Heart" },
+            { "value": "star", "label": "Star" }
+          ]
+        },
+        { "type": "text", "id": "title", "label": "Title", "default": "Value" },
+        { "type": "textarea", "id": "text", "label": "Text" }
+      ]
+    },
+    {
+      "type": "benefit",
+      "name": "Benefit",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icon",
+          "default": "check_mark",
+          "options": [
+            { "value": "check_mark", "label": "Check" },
+            { "value": "truck", "label": "Shipping" },
+            { "value": "return", "label": "Return" },
+            { "value": "chat_bubble", "label": "Chat" },
+            { "value": "lock", "label": "Lock" },
+            { "value": "heart", "label": "Heart" }
+          ]
+        },
+        { "type": "text", "id": "title", "label": "Title", "default": "Benefit" },
+        { "type": "textarea", "id": "text", "label": "Text" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "About"
+    }
+  ]
+}
+{% endschema %}

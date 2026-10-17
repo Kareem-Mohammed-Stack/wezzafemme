@@ -1,0 +1,97 @@
+{%- liquid
+  assign landing_images_mobile = product.metafields.custom.landing_page.value
+  if landing_images_mobile == blank
+    assign landing_images_mobile = product.metafields.custom.landing_page
+  endif
+
+  assign landing_images_desktop = product.metafields.custom.landing_page_desktop.value
+  if landing_images_desktop == blank
+    assign landing_images_desktop = product.metafields.custom.landing_page_desktop
+  endif
+-%}
+
+{%- if landing_images_mobile != blank -%}
+  <div class="orca-landing-page orca-landing-page--mobile large-up-hide">
+    {%- for image in landing_images_mobile -%}
+      <div class="orca-landing-page__image">
+        <img
+          srcset="
+            {%- if image.width >= 375 -%}{{ image | image_url: width: 375 }} 375w,{%- endif -%}
+            {%- if image.width >= 550 -%}{{ image | image_url: width: 550 }} 550w,{%- endif -%}
+            {%- if image.width >= 750 -%}{{ image | image_url: width: 750 }} 750w,{%- endif -%}
+            {%- if image.width >= 1100 -%}{{ image | image_url: width: 1100 }} 1100w,{%- endif -%}
+            {{ image | image_url }} {{ image.width }}w
+          "
+          src="{{ image | image_url: width: 750 }}"
+          sizes="100vw"
+          alt="{{ product.title | escape }} - Mobile landing image {{ forloop.index }}"
+          loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"
+          width="{{ image.width }}"
+          height="{{ image.height }}"
+        >
+      </div>
+    {%- endfor -%}
+  </div>
+{%- endif -%}
+
+{%- if landing_images_desktop != blank -%}
+  <div class="orca-landing-page orca-landing-page--desktop small-hide medium-hide">
+    {%- for image in landing_images_desktop -%}
+      <div class="orca-landing-page__image">
+        <img
+          srcset="
+            {%- if image.width >= 750 -%}{{ image | image_url: width: 750 }} 750w,{%- endif -%}
+            {%- if image.width >= 1100 -%}{{ image | image_url: width: 1100 }} 1100w,{%- endif -%}
+            {%- if image.width >= 1500 -%}{{ image | image_url: width: 1500 }} 1500w,{%- endif -%}
+            {%- if image.width >= 1780 -%}{{ image | image_url: width: 1780 }} 1780w,{%- endif -%}
+            {%- if image.width >= 2000 -%}{{ image | image_url: width: 2000 }} 2000w,{%- endif -%}
+            {{ image | image_url }} {{ image.width }}w
+          "
+          src="{{ image | image_url: width: 1500 }}"
+          sizes="100vw"
+          alt="{{ product.title | escape }} - Desktop landing image {{ forloop.index }}"
+          loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"
+          width="{{ image.width }}"
+          height="{{ image.height }}"
+        >
+      </div>
+    {%- endfor -%}
+  </div>
+{%- endif -%}
+
+<style>
+  .orca-landing-page {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .orca-landing-page__image {
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+  }
+
+  .orca-landing-page__image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  @media screen and (max-width: 749px) {
+    .orca-landing-page--desktop {
+      display: none !important;
+    }
+  }
+
+  @media screen and (min-width: 750px) {
+    .orca-landing-page--mobile {
+      display: none !important;
+    }
+  }
+</style>

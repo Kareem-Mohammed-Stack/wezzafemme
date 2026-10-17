@@ -1,0 +1,6 @@
+# Shopify CLI theme configuration for WezzaFamme
+# Working directory: C:\Users\zezos\OneDrive\Desktop\orca\Wezzafemme
+
+[environments.default]
+store = "vusdde-xe.myshopify.com"
+path = "."

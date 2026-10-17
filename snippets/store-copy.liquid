@@ -1,0 +1,20 @@
+{%- comment -%}
+  Rewrites store-specific copy from Theme settings → Brand.
+  Accepts text. Shipping and returns stay on the centralized windows.
+{%- endcomment -%}
+{%- liquid
+  assign source = text
+  assign shipping_window = settings.shipping_window | default: '3–5 days'
+  assign return_window = settings.return_window | default: '14 days'
+  assign contact_email = settings.contact_email | default: 'wezzafemme@gmail.com'
+  assign shipping_line = 'Orders are delivered in ' | append: shipping_window | append: '.'
+  assign return_phrase = 'within ' | append: return_window | append: ' of delivery'
+  assign source = source | replace: 'Shipping takes around 14 business days. All orders include tracked shipping.', shipping_line
+  assign source = source | replace: 'Orders are delivered in 3–5 days.', shipping_line
+  assign source = source | replace: 'within 14 days of delivery', return_phrase
+  assign source = source | replace: 'wezzafemme@gmail.com', contact_email
+  assign source = source | replace: 'WezzaFamme', shop.name
+  assign source = source | replace: 'Wezzafemme', shop.name
+  assign source = source | replace: 'WezzaFemme', shop.name
+-%}
+{{- source -}}

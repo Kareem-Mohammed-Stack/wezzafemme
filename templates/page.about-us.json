@@ -1,0 +1,105 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "about": {
+      "type": "orca-about",
+      "blocks": {
+        "value_selected": {
+          "type": "value",
+          "settings": {
+            "icon": "check_mark",
+            "title": "Carefully Selected Products",
+            "text": "We focus on useful products that offer real value and fit naturally into everyday life."
+          }
+        },
+        "value_fair": {
+          "type": "value",
+          "settings": {
+            "icon": "price_tag",
+            "title": "Fair Value",
+            "text": "We aim to offer a balance between quality, usefulness, and accessible pricing."
+          }
+        },
+        "value_support": {
+          "type": "value",
+          "settings": {
+            "icon": "chat_bubble",
+            "title": "Customer-Focused Support",
+            "text": "Our team is here to help with product questions, orders, delivery, and after-sales support."
+          }
+        },
+        "benefit_selected": {
+          "type": "benefit",
+          "settings": {
+            "icon": "check_mark",
+            "title": "Carefully Selected",
+            "text": "Our catalog is built around products chosen for their usefulness, quality, and everyday value."
+          }
+        },
+        "benefit_shipping": {
+          "type": "benefit",
+          "settings": {
+            "icon": "truck",
+            "title": "Tracked Shipping",
+            "text": "Orders are delivered in 3–5 days."
+          }
+        },
+        "benefit_returns": {
+          "type": "benefit",
+          "settings": {
+            "icon": "return",
+            "title": "14-Day Returns & Exchanges",
+            "text": "We offer a 14-day return or exchange policy to help make your shopping experience simple and hassle-free."
+          }
+        },
+        "benefit_care": {
+          "type": "benefit",
+          "settings": {
+            "icon": "chat_bubble",
+            "title": "Helpful Customer Care",
+            "text": "Need assistance with a product, order, delivery, return, or exchange? Our customer support team is ready to help."
+          }
+        }
+      },
+      "block_order": [
+        "value_selected",
+        "value_fair",
+        "value_support",
+        "benefit_selected",
+        "benefit_shipping",
+        "benefit_returns",
+        "benefit_care"
+      ],
+      "settings": {
+        "hero_eyebrow": "About WezzaFamme",
+        "hero_heading": "Everyday finds, chosen with care.",
+        "hero_text": "<p>At WezzaFamme, we bring together practical, stylish, and carefully selected products designed to make everyday shopping easier and more enjoyable.</p>",
+        "hero_scheme": "background-1",
+        "story_eyebrow": "Our story & mission",
+        "story_heading": "Simple Shopping. Better Choices.",
+        "story_text": "<p>WezzaFamme was created with one simple goal: to make discovering useful and reliable products easier.</p><p>We carefully select products that combine practicality, quality, and value so our customers can shop with confidence.</p><p>Whether you're looking for something useful for your daily routine, a thoughtful gift, or a product that simply makes life easier, we aim to make the experience simple from the moment you visit our store until your order arrives.</p>",
+        "story_scheme": "accent-2",
+        "quote_text": "<p>“We believe good shopping should feel simple, reliable, and worth coming back to.”</p>",
+        "quote_attribution": "— The WezzaFamme Team",
+        "quote_scheme": "background-2",
+        "why_eyebrow": "Why shop with us",
+        "why_heading": "What You Can Expect From WezzaFamme",
+        "why_text": "Every part of our shopping experience is designed around simplicity, reliability, and customer care.",
+        "why_scheme": "background-1",
+        "card_scheme": "accent-2",
+        "approach_eyebrow": "Our approach",
+        "approach_heading": "Shopping Should Feel Easy",
+        "approach_text": "<p>From discovering a product to receiving your order, we want every step to feel clear and straightforward.</p><p>That means simple product information, reliable delivery, practical policies, and support when you need it.</p>",
+        "approach_scheme": "background-1"
+      }
+    }
+  },
+  "order": ["main", "about"]
+}

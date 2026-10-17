@@ -1,0 +1,13 @@
+query Products($cursor: String) {
+  products(first: 100, after: $cursor) {
+    pageInfo {
+      hasNextPage
+      endCursor
+    }
+    nodes {
+      id
+      title
+      status
+    }
+  }
+}

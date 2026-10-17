@@ -1,0 +1,86 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "faq": {
+      "type": "orca-faq",
+      "blocks": {
+        "q1": {
+          "type": "question",
+          "settings": {
+            "question": "How long does shipping take?",
+            "answer": "<p>Orders are delivered in 3–5 days.</p>"
+          }
+        },
+        "q2": {
+          "type": "question",
+          "settings": {
+            "question": "How do I track my order?",
+            "answer": "<p>Tracked shipment is included with every order. A tracking number is emailed when your order ships. Use that number to follow delivery progress.</p>"
+          }
+        },
+        "q3": {
+          "type": "question",
+          "settings": {
+            "question": "What is the return window?",
+            "answer": "<p>You have 14 days after receiving an item to request a return. The item needs to be unused, in its original packaging, and include proof of purchase.</p>"
+          }
+        },
+        "q4": {
+          "type": "question",
+          "settings": {
+            "question": "How do I start a return?",
+            "answer": "<p>Email <a href=\"mailto:wezzafemme@gmail.com\">wezzafemme@gmail.com</a> with your order number. If the return is accepted, you will receive return instructions and, where applicable, a return shipping label. Items sent back without a request are not accepted.</p>"
+          }
+        },
+        "q5": {
+          "type": "question",
+          "settings": {
+            "question": "Which items cannot be returned?",
+            "answer": "<p>Perishable goods, custom products, personal care goods, hazardous materials, sale items, and gift cards cannot be returned. If an order is shipped into the European Union, a 14-day cooling-off period also applies.</p>"
+          }
+        },
+        "q6": {
+          "type": "question",
+          "settings": {
+            "question": "Can I exchange an item?",
+            "answer": "<p>Return the item you have. After the return is accepted, place a separate order for the new item.</p>"
+          }
+        },
+        "q7": {
+          "type": "question",
+          "settings": {
+            "question": "What if my order arrives damaged?",
+            "answer": "<p>Inspect the order when it arrives. Email <a href=\"mailto:wezzafemme@gmail.com\">wezzafemme@gmail.com</a> right away if an item is defective, damaged, or incorrect so it can be reviewed.</p>"
+          }
+        },
+        "q8": {
+          "type": "question",
+          "settings": {
+            "question": "How do I contact the store?",
+            "answer": "<p>Email <a href=\"mailto:wezzafemme@gmail.com\">wezzafemme@gmail.com</a> or use the <a href=\"/pages/contact\">contact page</a>. Include your order number if you already placed an order.</p>"
+          }
+        }
+      },
+      "block_order": ["q1", "q2", "q3", "q4", "q5", "q6", "q7", "q8"],
+      "settings": {
+        "eyebrow": "Help",
+        "title": "Questions, answered",
+        "description": "Shipping, returns, and how to reach WezzaFamme.",
+        "heading_size": "h1",
+        "open_first": true,
+        "color_scheme": "background-1",
+        "accent": "#E84E1A",
+        "padding_top": 56,
+        "padding_bottom": 72
+      }
+    }
+  },
+  "order": ["main", "faq"]
+}

@@ -1,0 +1,694 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "8501c1ae-8c44-4ae6-9462-f5b4f385fe40": {
+      "type": "slideshow",
+      "blocks": {
+        "template--21513975202099__8501c1ae-8c44-4ae6-9462-f5b4f385fe40-slide-1": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Gemini_Generated_Image_fduiz7fduiz7fdui.jpg",
+            "caption": "",
+            "block_cap_size": 16,
+            "cap_color": "#ffffff",
+            "heading": "",
+            "block_head_size-2": 46,
+            "block_head_size-mobile": 32,
+            "block_head_line": 1,
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify://collections/all",
+            "link-2": "shopify://collections/all",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-2",
+            "text_alignment_mobile": "center",
+            "mobile_box_align": "center",
+            "mobile_text_spacing": 0
+          }
+        }
+      },
+      "block_order": [
+        "template--21513975202099__8501c1ae-8c44-4ae6-9462-f5b4f385fe40-slide-1"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "banner_border": 0,
+        "slide_height": "adapt_image",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "hide_navigation": false,
+        "change_slides_speed": 5,
+        "show_text_below": false,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "collection_list_CkdTEU": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_e88hch": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "beauty-hair",
+            "hero": "straightener"
+          }
+        },
+        "featured_collection_Enyp3X": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "home-living",
+            "hero": "necklace"
+          }
+        },
+        "featured_collection_8FBVq3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "kids-baby",
+            "hero": "kids-figurine"
+          }
+        },
+        "featured_collection_dm9GA8": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "pet-care",
+            "hero": "petbed"
+          }
+        },
+        "featured_collection_orca5": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "wellness",
+            "hero": "pillow"
+          }
+        },
+        "featured_collection_orca6": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "home-living",
+            "hero": "blower"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_e88hch",
+        "featured_collection_Enyp3X",
+        "featured_collection_8FBVq3",
+        "featured_collection_dm9GA8",
+        "featured_collection_orca5",
+        "featured_collection_orca6"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "eyebrow": "Shop",
+        "title": "Browse the catalog",
+        "description": "Home, wellness, and everyday products in one place.",
+        "heading_size": "h1",
+        "columns_desktop": 3,
+        "color_scheme": "background-1",
+        "gradient_from": "#e84e1a",
+        "gradient_mid": "#eb6335",
+        "gradient_to": "#393937",
+        "pedestal": "#393937",
+        "show_view_all": true,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 56,
+        "padding_bottom": 56
+      }
+    },
+    "featured_collection_home": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Our Best Sellers",
+        "description": "<p>Home, wellness, and everyday products from WezzaFamme.</p>",
+        "collection_text_alignment": "center",
+        "show_description": true,
+        "description_style": "body",
+        "collection": "all",
+        "show_collection_image": false,
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "navigation_on_desk": true,
+        "color_scheme": "accent-2",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "show_scroll_tags": false,
+        "enable_quick_desc": false,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 14,
+        "enable_quick_add": false,
+        "show_secondary_add": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "navigation_on_mobile": true,
+        "padding_top": 48,
+        "padding_bottom": 48
+      }
+    },
+    "featured_product_pNbQEH": {
+      "type": "featured-product",
+      "blocks": {
+        "text_kccpke": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_cePDgT": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_XAkNN7": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size_2": 1,
+            "badge_size": 14,
+            "sale_price_color": "#131313",
+            "badge_price": "#000000",
+            "badge_bg": "#fff1e8",
+            "badge_border": "#f2f2f2",
+            "price_bold": false,
+            "price_bold_2": false,
+            "badge_hide": false,
+            "taxes_hide": false,
+            "shipping_hide": false,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker_BtXMtY": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatchType": "color",
+            "optionName": "Color",
+            "swatchStyle": "round",
+            "swatchSize": 30,
+            "swatchHeight": 30
+          }
+        },
+        "quantity_selector_rwNnNX": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_Mxy8CL": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        }
+      },
+      "block_order": [
+        "text_kccpke",
+        "title_cePDgT",
+        "price_XAkNN7",
+        "variant_picker_BtXMtY",
+        "quantity_selector_rwNnNX",
+        "buy_buttons_Mxy8CL"
+      ],
+      "name": "t:sections.featured-product.presets.name",
+      "settings": {
+        "product": "sollora-animal-shape-rechargeable-night-light",
+        "eyebrow": "Featured",
+        "color_scheme": "background-1",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "media_position": "left",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 56,
+        "padding_bottom": 56
+      }
+    },
+    "orca_testimonials_home": {
+      "type": "orca-testimonials",
+      "blocks": {
+        "quote_1": {
+          "type": "quote",
+          "settings": {
+            "quote": "Arrived faster than I expected and packed carefully. I will order again.",
+            "author": "Maya R.",
+            "role": "Verified buyer",
+            "rating": 5
+          }
+        },
+        "quote_2": {
+          "type": "quote",
+          "settings": {
+            "quote": "The site made it easy to find what I needed. Checkout was straightforward.",
+            "author": "James L.",
+            "role": "Repeat customer",
+            "rating": 5
+          }
+        },
+        "quote_3": {
+          "type": "quote",
+          "settings": {
+            "quote": "Support answered the same day and the exchange was simple.",
+            "author": "Priya S.",
+            "role": "Verified buyer",
+            "rating": 5
+          }
+        },
+        "quote_4": {
+          "type": "quote",
+          "settings": {
+            "quote": "Quality matched the photos. Feels like a store I can trust.",
+            "author": "Daniel K.",
+            "role": "Verified buyer",
+            "rating": 5
+          }
+        },
+        "quote_5": {
+          "type": "quote",
+          "settings": {
+            "quote": "Bought a gift and they helped me get it there on time.",
+            "author": "Elena M.",
+            "role": "Verified buyer",
+            "rating": 5
+          }
+        },
+        "quote_6": {
+          "type": "quote",
+          "settings": {
+            "quote": "Clear policies, no surprises. That is rare online.",
+            "author": "Chris T.",
+            "role": "Repeat customer",
+            "rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "quote_1",
+        "quote_2",
+        "quote_3",
+        "quote_4",
+        "quote_5",
+        "quote_6"
+      ],
+      "settings": {
+        "eyebrow": "Reviews",
+        "title": "Loved by customers",
+        "description": "Real notes from people who shop with us.",
+        "heading_size": "h1",
+        "row_count": "two",
+        "speed": 42,
+        "color_scheme": "accent-2",
+        "accent": "#e84e1a",
+        "padding_top": 36,
+        "padding_bottom": 64
+      }
+    },
+    "orca_faq_home": {
+      "type": "orca-faq",
+      "blocks": {
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "How long does shipping take?",
+            "answer": "<p>Orders are delivered in 3–5 days.</p>"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "What is your return policy?",
+            "answer": "<p>You have 14 days after receiving an item to request a return. The item needs to be unused, in its original packaging, with proof of purchase. Email wezzafemme@gmail.com to start a return. Some items, including personal care goods, perishable goods, custom products, and sale items, cannot be returned. Full details are on the refund policy.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "How do I start a return?",
+            "answer": "<p>Email wezzafemme@gmail.com. If the return is accepted, you will receive a return shipping label and instructions. Items sent back without a request are not accepted.</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "How do I track my order?",
+            "answer": "<p>Tracked shipment is included. A tracking number is emailed when the order ships.</p>"
+          }
+        },
+        "question_5": {
+          "type": "question",
+          "settings": {
+            "question": "Which payment methods do you accept?",
+            "answer": "<p>Available payment methods are shown at checkout.</p>"
+          }
+        },
+        "question_6": {
+          "type": "question",
+          "settings": {
+            "question": "How do I contact the store?",
+            "answer": "<p>Email wezzafemme@gmail.com, or use the contact page. Include your order number if you already placed an order.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4",
+        "question_5",
+        "question_6"
+      ],
+      "settings": {
+        "eyebrow": "Help",
+        "title": "Questions, answered",
+        "description": "Shipping, returns, and ordering — the essentials.",
+        "heading_size": "h1",
+        "open_first": true,
+        "color_scheme": "background-1",
+        "accent": "#e84e1a",
+        "padding_top": 56,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_VftXBe": {
+      "type": "image-banner",
+      "blocks": {
+        "buttons_DHqWrr": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "shop now",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "buttons_DHqWrr"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "962d8799-4c96-4dff-a9b1-1d205810a85c": {
+      "type": "lumin-grids",
+      "disabled": true,
+      "settings": {
+        "video_border": 0,
+        "zoom_hover": true,
+        "loading_color": "#f2f2f2",
+        "grid_gap": 8,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "margin_top": 0,
+        "margin_bottom": 40
+      }
+    },
+    "c18aac23-6734-44b2-9bac-a12c89451461": {
+      "type": "rich-text",
+      "blocks": {
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Product Reviews and Ratings",
+            "heading_size": "h1"
+          }
+        },
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Display customer reviews and ratings to highlight the experiences of previous buyers. Make sure to include star ratings, written reviews, and the option for visitors to leave their feedback.</p>"
+          }
+        },
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-button-1": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-heading-1",
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-text-1",
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-button-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 68,
+        "padding_bottom": 0
+      }
+    },
+    "ce80fbd5-16e8-4f22-b171-7b093ecf87a6": {
+      "type": "lumin-grids",
+      "blocks": {
+        "template--21513975202099__ce80fbd5-16e8-4f22-b171-7b093ecf87a6-text-1": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Love it so much -  </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Sofia R.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        },
+        "f44cb807-4839-42d1-b7ef-213b67d51316": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Perfect! - </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Marta K.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        },
+        "7d27a2d2-446b-41e3-8e1b-cc0e052b52d9": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Exceeded my expectations! -  </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Sara J.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        },
+        "074430d7-324d-41c4-9f12-75e94373ea0f": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Highly recommended </strong>- <strong> </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Wendy W.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--21513975202099__ce80fbd5-16e8-4f22-b171-7b093ecf87a6-text-1",
+        "f44cb807-4839-42d1-b7ef-213b67d51316",
+        "7d27a2d2-446b-41e3-8e1b-cc0e052b52d9",
+        "074430d7-324d-41c4-9f12-75e94373ea0f"
+      ],
+      "disabled": true,
+      "settings": {
+        "video_border": 6,
+        "zoom_hover": true,
+        "loading_color": "#f2f2f2",
+        "grid_gap": 8,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "margin_top": 0,
+        "margin_bottom": 36
+      }
+    },
+    "6b53f861-3aae-4cc4-a699-aca63db5c942": {
+      "type": "timer",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "accent-2",
+        "layout": "grid",
+        "show_border": false,
+        "video_border": 6,
+        "first_text": "Shop our best deals for",
+        "third_text": "Offers ends in",
+        "small_text": 16,
+        "small_text_mb": 16,
+        "second_text": "BLACK FRIDAY",
+        "big_text": 28,
+        "big_text_mb": 16,
+        "url": "#",
+        "timer": "10/31/2024 23:20",
+        "timer_days": "D",
+        "timer_text": 16,
+        "timer_text_mb": 16,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "margin_top": 32,
+        "margin_bottom": 32
+      }
+    }
+  },
+  "order": [
+    "8501c1ae-8c44-4ae6-9462-f5b4f385fe40",
+    "collection_list_CkdTEU",
+    "featured_collection_home",
+    "featured_product_pNbQEH",
+    "orca_testimonials_home",
+    "orca_faq_home",
+    "image_banner_VftXBe",
+    "962d8799-4c96-4dff-a9b1-1d205810a85c",
+    "c18aac23-6734-44b2-9bac-a12c89451461",
+    "ce80fbd5-16e8-4f22-b171-7b093ecf87a6",
+    "6b53f861-3aae-4cc4-a699-aca63db5c942"
+  ]
+}

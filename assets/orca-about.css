@@ -1,0 +1,250 @@
+.orca-about {
+  overflow-x: clip;
+  color: rgb(var(--color-foreground));
+}
+
+.orca-about__band {
+  padding: 4.8rem 0;
+}
+
+.orca-about__eyebrow {
+  margin: 0 0 1.2rem;
+  color: rgb(var(--color-button));
+  font-family: var(--font-body-family);
+  font-size: 1.2rem;
+  font-weight: 650;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.orca-about__title {
+  margin: 0;
+}
+
+.orca-about__hero {
+  text-align: center;
+}
+
+.orca-about__hero .orca-about__title {
+  max-width: 16ch;
+  margin-inline: auto;
+}
+
+.orca-about__lead,
+.orca-about__copy {
+  margin: 1.6rem 0 0;
+  font-size: 1.6rem;
+  letter-spacing: 0.02rem;
+  line-height: 1.7;
+}
+
+.orca-about__lead {
+  max-width: 68rem;
+  margin-inline: auto;
+}
+
+.orca-about__copy p,
+.orca-about__lead p {
+  margin: 0 0 1.4rem;
+}
+
+.orca-about__copy p:last-child,
+.orca-about__lead p:last-child {
+  margin-bottom: 0;
+}
+
+.orca-about__split {
+  display: grid;
+  gap: 2.4rem;
+}
+
+.orca-about__values {
+  display: grid;
+  gap: 2.8rem;
+  margin-top: 4rem;
+  padding-top: 3.2rem;
+  border-top: 0.1rem solid rgba(var(--color-foreground), 0.12);
+}
+
+.orca-about__value {
+  display: grid;
+  grid-template-columns: 4.4rem minmax(0, 1fr);
+  gap: 1.4rem;
+  align-items: start;
+}
+
+.orca-about__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.4rem;
+  height: 4.4rem;
+  border-radius: var(--buttons-radius);
+  background: rgb(var(--color-background));
+  color: rgb(var(--color-button));
+}
+
+.orca-about__icon .icon {
+  width: 2rem;
+  height: 2rem;
+}
+
+.orca-about__icon .icon,
+.orca-about__icon .icon path {
+  fill: currentColor;
+}
+
+.orca-about__value-title,
+.orca-about__card-title {
+  margin: 0;
+  font-size: calc(var(--font-heading-scale) * 1.8rem);
+  line-height: 1.3;
+}
+
+.orca-about__value-text,
+.orca-about__card-text {
+  margin: 0.6rem 0 0;
+  font-size: 1.5rem;
+  letter-spacing: 0.02rem;
+  line-height: 1.6;
+}
+
+.orca-about__statement {
+  text-align: center;
+}
+
+.orca-about__quote {
+  max-width: 78rem;
+  margin: 0 auto;
+  font-family: var(--font-heading-family);
+  font-size: calc(var(--font-heading-scale) * 2.6rem);
+  font-weight: var(--font-heading-weight);
+  letter-spacing: var(--font-heading-spacing);
+  line-height: 1.35;
+}
+
+.orca-about__quote p {
+  margin: 0;
+}
+
+.orca-about__attribution {
+  margin: 2rem 0 0;
+  font-size: 1.4rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.orca-about__intro {
+  max-width: 68rem;
+  margin: 1.6rem auto 0;
+  text-align: center;
+  font-size: 1.6rem;
+  letter-spacing: 0.02rem;
+  line-height: 1.7;
+}
+
+.orca-about__center {
+  text-align: center;
+}
+
+.orca-about__cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.6rem;
+  margin-top: 3.6rem;
+}
+
+.orca-about__card {
+  height: 100%;
+  padding: 2.4rem 2rem;
+}
+
+.orca-about__card .orca-about__icon {
+  margin-bottom: 1.6rem;
+  background: rgba(var(--color-button), 0.12);
+}
+
+.orca-about__narrow {
+  max-width: 72rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.orca-about__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 2.8rem;
+}
+
+.orca-about__hero .orca-about__actions .button.button--primary {
+  --color-button-text: 255, 255, 255;
+  color: rgb(var(--color-button-text));
+}
+
+@media screen and (max-width: 749px) {
+  .orca-about__actions .button {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 750px) {
+  .orca-about__band {
+    padding: 7.2rem 0;
+  }
+
+  .orca-about__lead,
+  .orca-about__copy,
+  .orca-about__intro {
+    font-size: 1.8rem;
+  }
+
+  .orca-about__values {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3.2rem;
+    margin-top: 5.6rem;
+    padding-top: 4rem;
+  }
+
+  .orca-about__value {
+    grid-template-columns: 1fr;
+  }
+
+  .orca-about__cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  .orca-about__quote {
+    font-size: calc(var(--font-heading-scale) * 3.6rem);
+  }
+}
+
+@media screen and (min-width: 990px) {
+  .orca-about__band {
+    padding: 9.6rem 0;
+  }
+
+  .orca-about__hero {
+    padding-top: 10.4rem;
+    padding-bottom: 8.8rem;
+  }
+
+  .orca-about__split {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 6.4rem;
+    align-items: start;
+  }
+
+  .orca-about__split .orca-about__copy {
+    margin-top: 0.4rem;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .orca-about__cards {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

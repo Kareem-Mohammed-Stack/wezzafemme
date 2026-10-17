@@ -1,0 +1,80 @@
+{% comment %}
+  Renders featured collection links for a parent nav item.
+
+  Accepts:
+  - parent_link: {Link} top-level menu link
+  - mode: {String} mega | drawer | dropdown
+{% endcomment %}
+
+{%- liquid
+  assign parent_setting = section.settings.featured_nav_parent | default: 'shop' | downcase
+  assign parent_title = parent_link.title | downcase
+  assign parent_match = false
+
+  if parent_link.handle == parent_setting or parent_title == parent_setting
+    assign parent_match = true
+  endif
+-%}
+
+{%- if parent_match -%}
+  {%- if section.settings.featured_nav_collections.count > 0 -%}
+    {%- assign category_items = section.settings.featured_nav_collections -%}
+    {%- assign use_handle_list = false -%}
+  {%- else -%}
+    {%- assign handle_csv = section.settings.featured_nav_collection_handles | default: 'beauty-hair,home-living,kids-baby,pet-care,lighting,wellness' -%}
+    {%- assign category_items = handle_csv | split: ',' -%}
+    {%- assign use_handle_list = true -%}
+  {%- endif -%}
+
+  {%- for category_item in category_items -%}
+    {%- liquid
+      if use_handle_list
+        assign category_handle = category_item | strip
+        assign collection = collections[category_handle]
+      else
+        assign collection = category_item
+      endif
+    -%}
+    {%- if collection != blank -%}
+      {%- liquid
+        assign category_image = collection.featured_image | default: collection.image
+        if category_image == blank and collection.products_count > 0
+          assign category_image = collection.products.first.featured_media.preview_image
+        endif
+      -%}
+      <li>
+        {%- if mode == 'mega' and section.settings['extended-megamenu-show-imgs'] == 'yes' and category_image != blank -%}
+          <a href="{{ collection.url }}">
+            {{
+              category_image
+              | image_url: width: 400
+              | image_tag: class: 'mega_menu_link_img', loading: 'lazy', alt: collection.title
+            }}
+          </a>
+        {%- endif -%}
+        {%- if mode == 'mega' -%}
+          <a
+            href="{{ collection.url }}"
+            class="mega-menu__link mega-menu__link--level-2 lumin-mega link"
+          >
+            {{ collection.title | escape }}
+          </a>
+        {%- elsif mode == 'drawer' -%}
+          <a
+            href="{{ collection.url }}"
+            class="menu-drawer__menu-item link link--text list-menu__item focus-inset"
+          >
+            {{ collection.title | escape }}
+          </a>
+        {%- else -%}
+          <a
+            href="{{ collection.url }}"
+            class="header__menu-item list-menu__item link link--text focus-inset caption-large"
+          >
+            {{ collection.title | escape }}
+          </a>
+        {%- endif -%}
+      </li>
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}

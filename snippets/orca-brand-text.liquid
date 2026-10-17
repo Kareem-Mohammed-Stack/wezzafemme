@@ -1,0 +1,5 @@
+{%- comment -%}
+  Customer-facing copy: replace legacy brand names.
+  @param {string} text
+{%- endcomment -%}
+{{- text | replace: 'Sollora', shop.name | replace: 'SOLLORA', shop.name | replace: 'sollora', shop.name | replace: 'Solora', shop.name | replace: 'solora', shop.name | replace: 'WezzaFemme', shop.name | replace: 'WezzaFamme', shop.name | replace: 'Wezzafemme', shop.name | replace: 'wezzafemme', shop.name -}}

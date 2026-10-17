@@ -1,0 +1,45 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "contact_form_TNnwcM": {
+      "type": "contact-form",
+      "settings": {
+        "eyebrow": "",
+        "heading": "Contact Us",
+        "heading_size": "h1",
+        "heading_align": "center",
+        "heading_align_mobile": "center",
+        "sub_heading": "",
+        "sub_heading_align": "center",
+        "sub_heading_align_mobile": "center",
+        "contact_at": "Contact us at",
+        "email": "wezzafemme@gmail.com",
+        "support_note": "Our support team is available 24/7 and will get back to you as soon as possible.",
+        "color_scheme": "background-1",
+        "accent": "#E84E1A",
+        "padding_top": 56,
+        "padding_bottom": 64
+      }
+    }
+  },
+  "order": [
+    "main",
+    "contact_form_TNnwcM"
+  ]
+}
